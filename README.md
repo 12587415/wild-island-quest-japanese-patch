@@ -39,7 +39,7 @@
 
 ファンがうるさい場合は、FPS制限をかけると静かになります。
 `%LOCALAPPDATA%\WildIslandQuestUE\Saved\Config\Windows\GameUserSettings.ini`
-を開いて、次の1行を追加してください。
+を開いて、FrameRateLimitの値を次のように変えてください。項目がなければ1行追加してください。
 
 ```
 FrameRateLimit=30.000000
